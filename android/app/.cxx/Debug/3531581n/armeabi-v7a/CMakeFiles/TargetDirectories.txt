@@ -1,0 +1,2 @@
+C:/development/flutter-apps/todaydo_app/android/app/.cxx/Debug/3531581n/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/development/flutter-apps/todaydo_app/android/app/.cxx/Debug/3531581n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
